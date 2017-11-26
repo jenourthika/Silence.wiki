@@ -3,7 +3,7 @@
 # Description
 
 Silence is an application that allows two users to send each other encrypted SMS in firefox OS.
-It is inspired from an existing Android application : https://github.com/SilenceIM/Silence
+It is inspired from an existing Android application : https://github.com/SilenceIM/Silence.
 When an SMS is sent, the operator knows who sent the message, to whom it was sent and the time of sending.
 However, the messages do not use internet so no other actor is involved in the exchange. Only the operator can provide the SMS sent. 
 Silence is currently the only way to send encrypted messages without an internet connection.
